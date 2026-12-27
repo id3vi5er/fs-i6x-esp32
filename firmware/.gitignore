@@ -1,0 +1,4 @@
+.pio/
+sdkconfig.c3
+sdkconfig.c3.old
+../test/build/
